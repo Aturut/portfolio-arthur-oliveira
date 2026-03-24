@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Meu Portfólio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!--Menu principal-->
+    <div id="menu">
+        <ul>
+            <li><a href="#sobre">Sobre mim</a></li>
+            <li><a href="#formacao">Formação</a></li>
+            <li><a href="#portfolio">Portfólio</a></li>
+            <li><a href="#contato">Contato</a></li>
+        </ul>
+    </div>
+    <!--Organiza as seções de informações-->
+    <div id="conteudo">
+        <div id="sobre" class="secao">
+            <h1>Sobre mim</h1>
+            <p>Olá! Meu nome é Arthur de Oliveira Silva. Sou estudante de Engenharia de Software e atuo como professor de robótica. Nas horas vagas, estudo para concursos, gosto de ler novels, e de jogar alguns jogos no meu PC.</p>
+        </div>
+
+        <div id="formacao" class="secao">
+            <h1>Formação</h1>
+            <ul>
+                <li>Engenharia de Software (Em andamento)</li>
+            </ul>
+        </div>
+
+        <div id="portfolio" class="secao">
+            <h1>Portfólio</h1>
+            <ul>
+                <li><strong>Ensino de Robótica:</strong> Sou professor de robótica em uma Escola Municipal do meu município, trabalhando com lógica, informática e o desenvolvimento de projetos tecnológicos com os alunos.</li>
+            </ul>
+        </div>
+        <!-- Seção de contato-->
+        <div id="contato" class="secao">
+            <h1>Contato</h1>
+            <form onsubmit="return validarFormulario(event)">
+                <label>Nome:</label><br>
+                <input type="text" id="nome"><br><br>
+
+                <label>E-mail:</label><br>
+                <input type="text" id="email"><br><br>
+
+                <label>Mensagem:</label><br>
+                <textarea id="mensagem" rows="5"></textarea><br><br>
+
+                <button type="submit">Enviar Mensagem</button>
+            </form>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

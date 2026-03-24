@@ -1,0 +1,60 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+/* Configuração para o menu ficar grudado no topo da tela e com fundo escuro */
+#menu {
+    background-color: #333333;
+    text-align: center;
+    position: fixed;
+    width: 100%;
+    top: 0;
+}
+
+#menu ul {
+    list-style-type: none;
+    margin: 0;
+    padding: 15px;
+}
+
+#menu li {
+    display: inline-block;
+    margin-right: 20px;
+}
+
+#menu a {
+    color: white;
+    text-decoration: none;
+    font-size: 18px;
+}
+
+/* Evita que o conteúdo fique escondido atrás do menu fixo */
+#conteudo {
+    margin-top: 80px;    
+    padding: 20px;
+}
+
+.secao {
+    padding-top: 40px;
+    padding-bottom: 40px;
+    border-bottom: 1px solid #cccccc;
+}
+
+/* Limitando a largura das caixas de texto para não ficarem gigantes na tela do computador */
+input, textarea {
+    width: 100%;
+    max-width: 400px;
+    padding: 8px;
+    margin-top: 5px;
+}
+
+button {
+    margin-top: 15px;
+    padding: 10px 20px;
+    background-color: #333333;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
